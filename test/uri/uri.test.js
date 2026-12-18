@@ -1,5 +1,5 @@
 import test from 'brittle'
-import { isSegment, validate, sameName, isUri, parse, format, join, parent, split } from '../index.js'
+import { isSegment, validate, sameName, isUri, parse, format, join, parent, split } from '../../index.js'
 
 test('isSegment', (t) => {
   for (const s of ['main', 'a-1', '0', 'phase-1', 'request.md', 'a.tar.gz']) t.ok(isSegment(s), s)

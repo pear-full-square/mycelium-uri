@@ -1,5 +1,5 @@
 import test from 'brittle'
-import { isName, validateName, isDataName, validateDataName, uriFormOf, dataNameOf, isHidden, HIDDEN, isSegment } from '../index.js'
+import { isName, validateName, isDataName, validateDataName, uriFormOf, dataNameOf, isHidden, HIDDEN, isSegment } from '../../index.js'
 
 test('names: lowercase words joined by single hyphens', (t) => {
   for (const s of ['hosts', 'peer-1', '0-probes', 'remote-1', 'a1-b2']) t.ok(isName(s), s)

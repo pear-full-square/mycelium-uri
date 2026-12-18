@@ -1,5 +1,5 @@
 import test from 'brittle'
-import { relative, stepsOf, selects, from, within, slashed, unslashed, segmented, joined, positionOf, ROOT } from '../index.js'
+import { relative, stepsOf, selects, from, within, slashed, unslashed, segmented, joined, positionOf, ROOT } from '../../index.js'
 
 test('relative: no leading slash, . the position itself, ./ allowed in front', (t) => {
   t.is(ROOT, '.')
